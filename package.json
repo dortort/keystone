@@ -24,7 +24,7 @@
   "dependencies": {
     "@trpc/client": "^10.0.0",
     "@trpc/server": "^10.0.0",
-    "better-sqlite3": "^11.0.0",
+    "better-sqlite3": "^12.11.1",
     "electron-trpc": "^0.7.1",
     "nanoid": "^6.0.1",
     "react": "^19.3.0",
@@ -46,9 +46,9 @@
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^4.0.0",
-    "@vitest/coverage-v8": "^3.0.0",
+    "@vitest/coverage-v8": "^3.2.7",
     "autoprefixer": "^10.6.1",
-    "electron": "^34.0.0",
+    "electron": "^41.10.6",
     "electron-builder": "^25.0.0",
     "electron-vite": "^5.0.0",
     "eslint": "^9.0.0",
@@ -60,7 +60,7 @@
     "tailwindcss": "^3.4.0",
     "typescript": "^5.7.0",
     "typescript-eslint": "^8.70.1",
-    "vitest": "^3.0.0"
+    "vitest": "^3.2.6"
   },
   "build": {
     "appId": "com.dortort.keystone",
@@ -89,6 +89,23 @@
         "AppImage",
         "deb"
       ]
+    }
+  },
+  "pnpm": {
+    "overrides": {
+      "@babel/core@7.29.0": "7.29.7",
+      "@humanfs/node@0.16.7": "0.16.8",
+      "@xmldom/xmldom@0.8.11": "0.8.15",
+      "baseline-browser-mapping@2.11.25": "2.11.29",
+      "brace-expansion@1.1.12": "1.1.21",
+      "browserslist@4.29.0": "4.29.3",
+      "form-data@4.0.5": "4.0.6",
+      "ip-address@10.1.0": "10.7.4",
+      "js-yaml@4.1.1": "4.3.2",
+      "postcss-selector-parser@6.1.2": "6.1.4",
+      "source-map-js@1.2.1": "1.2.2",
+      "tmp@0.2.5": "0.2.7",
+      "vite@7.3.1": "7.3.7"
     }
   }
 }
